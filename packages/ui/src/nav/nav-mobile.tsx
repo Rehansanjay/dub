@@ -262,14 +262,14 @@ const ChildItem = ({
     >
       <div
         className={cn(
-          "flex size-10 items-center justify-center rounded-lg border border-neutral-200 bg-gradient-to-t from-neutral-100",
+          "flex size-10 items-center justify-center rounded-lg border border-neutral-200 bg-gradient-to-t from-neutral-100 dark:border-white/10 dark:from-white/5",
           size === "small" && "size-8",
         )}
       >
         {SpecialIcon ?? (
           <Icon
             className={cn(
-              "size-5 text-neutral-700 grayscale",
+              "size-5 text-neutral-700 grayscale dark:text-white/70",
               size === "small" && "size-4",
             )}
           />
@@ -277,10 +277,10 @@ const ChildItem = ({
       </div>
       <div>
         <div className="flex items-center gap-2">
-          <h2 className="text-sm font-medium text-neutral-900">{title}</h2>
+          <h2 className="text-sm font-medium text-neutral-900 dark:text-white">{title}</h2>
         </div>
         {description && (
-          <p className="text-sm text-neutral-500">{description}</p>
+          <p className="text-sm text-neutral-500 dark:text-white/50">{description}</p>
         )}
       </div>
     </Link>
